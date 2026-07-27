@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Patel Ghanshyam Jayeshkumar | Python & AI Developer Portfolio</title>
+  <meta name="title" content="Patel Ghanshyam Jayeshkumar | Python & AI Developer Portfolio">
+  <meta name="description" content="Professional Portfolio of Patel Ghanshyam Jayeshkumar. Specializing in Python backends, Django frameworks, LLM integrations (OpenAI/Gemini APIs), and web automation.">
+  <meta name="keywords" content="Python Developer, Django Backend, AI Automation, LangChain, RAG Developer, India, REST API, Software Engineer Portfolio">
+  <meta name="author" content="Patel Ghanshyam Jayeshkumar">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ghanshyam.dev/">
+  <meta property="og:title" content="Patel Ghanshyam | Python & AI Backend Developer">
+  <meta property="og:description" content="SaaS-inspired developer portfolio visualizing backend system architectures, RAG solutions, and data analytics dashboards.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Patel Ghanshyam | Python & AI Backend Developer">
+  <meta property="twitter:description" content="SaaS-inspired developer portfolio visualizing backend system architectures, RAG solutions, and data analytics dashboards.">
+
+  <!-- Fonts & Core Style Libraries -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Loading Animation screen -->
+  <div id="loader-wrapper">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <div class="loader-text font-mono mt-3">INITIALIZING SYSTEM_ENV...</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Tracker -->
+  <div class="scroll-progress"></div>
+
+  <!-- Background Particle Animation -->
+  <div id="particles-js"></div>
+
+  <!-- Main Grid Wrapper -->
+  <div class="content-wrapper">
+
+    <!-- Floating Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom glass-panel">
+      <div class="container-fluid">
+        <a class="navbar-brand fs-4 navbar-brand-name" href="#">Ghanshyam.dev</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="portfolioNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#certifications">Certificates</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/blog/">Blog</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle between dark and light themes">
+              <i class="fas fa-sun"></i>
+            </button>
+            <a href="#contact" class="btn btn-primary btn-sm rounded-pill px-4">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECTION 1: HERO SECTION -->
+    <section id="hero" class="min-vh-100 d-flex align-items-center pt-5">
+      <div class="container pt-5">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <span class="section-label">PYTHON & AI ENGINEER</span>
+            <h1 class="display-3 fw-extrabold mt-3 mb-4">
+              Hi, I'm <br><span class="text-gradient-primary">Patel Ghanshyam</span>
+            </h1>
+            <h2 class="h3 fw-semibold text-secondary mb-4 min-height-typed">
+              Developer in <span id="typed-element"></span>
+            </h2>
+            <p class="lead text-secondary mb-5">
+              Engineered for high performance. Specializing in python system architectures, REST APIs, custom LLMs workflows (RAG), and data analytics tools.
+            </p>
+            <div class="d-flex flex-wrap gap-3 align-items-center">
+              <button onclick="smoothScroll('#projects')" class="btn btn-primary rounded-pill px-4 py-3 shadow-sm">
+                <i class="fas fa-folder-open me-2"></i>View Projects
+              </button>
+              
+              <!-- Download resume options -->
+              <div class="dropdown">
+                <button class="btn btn-outline-secondary dropdown-toggle rounded-pill px-4 py-3" type="button" id="resumeDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                  <i class="fas fa-file-pdf me-2"></i>Download Resume
+                </button>
+                <ul class="dropdown-menu dropdown-menu-glass border border-secondary" aria-labelledby="resumeDropdown">
+                  <li><a class="dropdown-item py-2" href="assets/documents/resume.pdf" download onclick="trackDynamicEvent('resume_download', 'portfolio')"><i class="fas fa-file-invoice me-2 text-primary"></i>Portfolio Resume</a></li>
+                  <li><a class="dropdown-item py-2" href="assets/documents/resume.pdf" download onclick="trackDynamicEvent('resume_download', 'ats')"><i class="fas fa-laptop-code me-2 text-success"></i>ATS-Optimized CV</a></li>
+                </ul>
+              </div>
+
+              <button onclick="smoothScroll('#contact')" class="btn btn-link nav-link-custom text-decoration-none d-flex align-items-center py-3">
+                <i class="fas fa-paper-plane me-2"></i>Hire Me
+              </button>
+            </div>
+            
+            <!-- Quick Hub Socials -->
+            <div class="d-flex gap-4 mt-5">
+              <a href="https://github.com/dhyan2309" target="_blank" class="social-icon-btn text-secondary fs-4" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/ghanshyamptl" target="_blank" class="social-icon-btn text-secondary fs-4" aria-label="LinkedIn Link"><i class="fab fa-linkedin"></i></a>
+              <a href="mailto:gp262099@gmail.com" class="social-icon-btn text-secondary fs-4" aria-label="Email Link"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+
+          <!-- Hero illustration profile and technology cloud -->
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="glow-wrapper text-center position-relative">
+              
+              <!-- Interactive Terminal Showcase -->
+              <div class="terminal-window mx-auto" style="max-width: 480px;">
+                <div class="terminal-header">
+                  <div class="terminal-circles">
+                    <span class="terminal-circle terminal-red"></span>
+                    <span class="terminal-circle terminal-yellow"></span>
+                    <span class="terminal-circle terminal-green"></span>
+                  </div>
+                  <div class="terminal-title">bash - developer@workspace</div>
+                </div>
+                <div class="terminal-body text-start" id="terminal-interactive-body">
+                  <!-- Javascript updates terminal here -->
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Section Metrics Showcase -->
+        <div class="row mt-5 pt-5 row-cols-2 row-cols-md-4 g-4" data-aos="fade-up">
+          <div class="col">
+            <div class="counter-box glass-card">
+              <div class="counter-val" data-target="12">0</div>
+              <div class="counter-label">Core Projects Completed</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="counter-box glass-card">
+              <div class="counter-val" data-target="4">0</div>
+              <div class="counter-label">Years of Engineering Study</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="counter-box glass-card">
+              <div class="counter-val" data-target="5">0</div>
+              <div class="counter-label">Technical Certifications</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="counter-box glass-card">
+              <div class="counter-val" data-target="15" data-float="false">0</div>
+              <div class="counter-label">Backend Tools Mastered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT ME -->
+    <section id="about" class="py-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <span class="section-label">ABOUT MY WORK</span>
+            <h2 class="section-title">Motivated Python Developer <br>& Web Application Builder</h2>
+            <p class="text-secondary mb-4">
+              I am a motivated Computer Engineering student with a strong foundation in Python, Django, Web Development, and Data Structures. I am currently working as a Python Developer Intern at Brainybeam Info-Tech, gaining hands-on experience in real-world application design.
+            </p>
+            <p class="text-secondary mb-4">
+              Passionate about writing clean code, solving algorithmic problems, and developing scalable systems. I seek an entry-level Python Developer / Web Developer role to contribute technical skills and grow professionally.
+            </p>
+            
+            <div class="row g-4 mt-2">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="p-2 bg-primary-glow text-primary rounded-3"><i class="fas fa-graduation-cap"></i></div>
+                  <div>
+                    <h5 class="mb-0 fw-bold">Education</h5>
+                    <small class="text-muted">B.Tech / Computer Engineering</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="p-2 bg-primary-glow text-primary rounded-3"><i class="fas fa-briefcase"></i></div>
+                  <div>
+                    <h5 class="mb-0 fw-bold">Experience</h5>
+                    <small class="text-muted">Python Developer Intern</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="glass-card p-4 rounded-4 glow-wrapper">
+              <h4 class="fw-bold mb-4"><i class="fas fa-heart text-danger me-2"></i>Core Engineering Philosophy</h4>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
+                <li class="d-flex align-items-start gap-3">
+                  <span class="badge bg-success rounded-pill mt-1"><i class="fas fa-check"></i></span>
+                  <div>
+                    <strong class="text-primary">Optimized Architecture FIRST</strong>
+                    <p class="text-secondary mb-0 small">I isolate business logic from database layers, and implement fast caches to support API performance.</p>
+                  </div>
+                </li>
+                <li class="d-flex align-items-start gap-3">
+                  <span class="badge bg-success rounded-pill mt-1"><i class="fas fa-check"></i></span>
+                  <div>
+                    <strong class="text-primary">Clean Orchestrated Pipelines</strong>
+                    <p class="text-secondary mb-0 small">Connecting LLM models requires precise instructions. I configure LangChain pipelines and clean text formatting beforehand.</p>
+                  </div>
+                </li>
+                <li class="d-flex align-items-start gap-3">
+                  <span class="badge bg-success rounded-pill mt-1"><i class="fas fa-check"></i></span>
+                  <div>
+                    <strong class="text-primary">Production-First Deployment</strong>
+                    <p class="text-secondary mb-0 small">Configured with Docker containers, secure environment variables, and unit tests designed to run seamlessly on Render or GitHub Pages.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SKILLS -->
+    <section id="skills" class="py-section bg-secondary-dim">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">CAPABILITIES</span>
+          <h2 class="section-title">My Professional Skill Set</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            A comprehensive overview of programming languages, framework layers, AI architectures, and developer tools.
+          </p>
+        </div>
+
+        <div class="row g-4 d-flex justify-content-center">
+          <!-- Circular progress skill cards -->
+          <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+            <div class="circular-skill-card text-center glass-card p-3">
+              <div class="circular-progress-wrapper mb-3" data-percentage="95">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="circular-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="circular-bar"></circle>
+                </svg>
+                <div class="circular-percentage-val">0%</div>
+              </div>
+              <div class="circular-skill-label"><i class="fab fa-python text-primary me-1"></i>Python</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+            <div class="circular-skill-card text-center glass-card p-3">
+              <div class="circular-progress-wrapper mb-3" data-percentage="90">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="circular-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="circular-bar"></circle>
+                </svg>
+                <div class="circular-percentage-val">0%</div>
+              </div>
+              <div class="circular-skill-label"><i class="fas fa-cubes text-info me-1"></i>Django</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+            <div class="circular-skill-card text-center glass-card p-3">
+              <div class="circular-progress-wrapper mb-3" data-percentage="85">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="circular-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="circular-bar"></circle>
+                </svg>
+                <div class="circular-percentage-val">0%</div>
+              </div>
+              <div class="circular-skill-label"><i class="fab fa-js text-warning me-1"></i>JavaScript</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+            <div class="circular-skill-card text-center glass-card p-3">
+              <div class="circular-progress-wrapper mb-3" data-percentage="90">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="circular-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="circular-bar"></circle>
+                </svg>
+                <div class="circular-percentage-val">0%</div>
+              </div>
+              <div class="circular-skill-label"><i class="fas fa-database text-success me-1"></i>SQL</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
+            <div class="circular-skill-card text-center glass-card p-3">
+              <div class="circular-progress-wrapper mb-3" data-percentage="80">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="circular-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="circular-bar"></circle>
+                </svg>
+                <div class="circular-percentage-val">0%</div>
+              </div>
+              <div class="circular-skill-label"><i class="fas fa-robot text-danger me-1"></i>AI / LLMs</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+            <div class="circular-skill-card text-center glass-card p-3">
+              <div class="circular-progress-wrapper mb-3" data-percentage="85">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="circular-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="circular-bar"></circle>
+                </svg>
+                <div class="circular-percentage-val">0%</div>
+              </div>
+              <div class="circular-skill-label"><i class="fab fa-docker text-primary me-1"></i>Tools/Docker</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-5">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-category-card glass-card">
+              <h5 class="fw-bold mb-3 text-gradient-primary"><i class="fas fa-code me-2"></i>Frontend</h5>
+              <div class="skill-badge-list">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">Bootstrap 5</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">jQuery</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-category-card glass-card">
+              <h5 class="fw-bold mb-3 text-gradient-primary"><i class="fas fa-server me-2"></i>Backend</h5>
+              <div class="skill-badge-list">
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">Django</span>
+                <span class="skill-badge">Flask</span>
+                <span class="skill-badge">REST APIs</span>
+                <span class="skill-badge">Java OOP</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-category-card glass-card">
+              <h5 class="fw-bold mb-3 text-gradient-primary"><i class="fas fa-brain me-2"></i>AI Automation</h5>
+              <div class="skill-badge-list">
+                <span class="skill-badge">Gemini API</span>
+                <span class="skill-badge">OpenAI API</span>
+                <span class="skill-badge">LangChain</span>
+                <span class="skill-badge">ChromaDB</span>
+                <span class="skill-badge">RAG Architectures</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-category-card glass-card">
+              <h5 class="fw-bold mb-3 text-gradient-primary"><i class="fas fa-tools me-2"></i>Dev Tools</h5>
+              <div class="skill-badge-list">
+                <span class="skill-badge">Git / GitHub</span>
+                <span class="skill-badge">Docker</span>
+                <span class="skill-badge">MySQL</span>
+                <span class="skill-badge">SQLite</span>
+                <span class="skill-badge">Postman</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FEATURED PROJECTS -->
+    <section id="projects" class="py-section">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">MY WORK</span>
+          <h2 class="section-title">Featured Coding Projects</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            Search or filter through some of my core applications, backend dashboards, and integrated AI automation engines.
+          </p>
+        </div>
+
+        <!-- Project Search & Filter Interface -->
+        <div class="project-search-container" data-aos="fade-up">
+          <div class="project-search-wrapper">
+            <i class="fas fa-search project-search-icon"></i>
+            <input type="text" id="project-search" class="project-search-input" placeholder="Search projects by stack e.g. Django, OpenAI...">
+          </div>
+        </div>
+
+        <div class="project-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">All Ecosystems</button>
+          <button class="filter-btn" data-filter="django">Django Web Apps</button>
+          <button class="filter-btn" data-filter="ai">AI & LLM Services</button>
+          <button class="filter-btn" data-filter="dashboard">Analytics / REST</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="row g-4 mt-2" id="projects-target-grid">
+          <!-- Rendered statically as fallback/SEO, and dynamically refreshed by Javascript -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="django" style="animation: fadeInUp 0.4s ease;">
+            <div class="project-card glass-card p-3 h-100 d-flex flex-column" onclick="launchProjectSpecs('dreamland-travels')">
+              <div class="project-img-wrapper mb-3 position-relative overflow-hidden rounded-3">
+                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=600" alt="Dreamland Travels System" class="project-img">
+                <div class="project-hover-overlay d-flex align-items-center justify-content-center">
+                  <span class="btn btn-sm btn-primary rounded-pill px-3 py-2"><i class="fas fa-search-plus me-2"></i>Inspect Architecture</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-1 mb-2">
+                <span class="project-tag">Django</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">Bootstrap 5</span>
+              </div>
+              <h4 class="project-title fw-bold mb-2">Dreamland Travels System</h4>
+              <p class="project-desc text-secondary small mb-4">Full-stack tourism portal with integrated booking calendars, automatic invoice generation (PDF downloads), custom admin management panel, and emails validation.</p>
+              <div class="mt-auto pt-3 border-top border-secondary d-flex justify-content-between align-items-center">
+                <span class="text-primary small fw-bold">View Technical Specs <i class="fas fa-arrow-right ms-1"></i></span>
+                <small class="text-muted"><i class="far fa-eye me-1"></i>142 hits</small>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-lg-4 project-item" data-category="ai" style="animation: fadeInUp 0.4s ease;">
+            <div class="project-card glass-card p-3 h-100 d-flex flex-column" onclick="launchProjectSpecs('ai-automation-workflow')">
+              <div class="project-img-wrapper mb-3 position-relative overflow-hidden rounded-3">
+                <img src="assets/images/ai-workflow.png" alt="AI Automation Workflow" class="project-img">
+                <div class="project-hover-overlay d-flex align-items-center justify-content-center">
+                  <span class="btn btn-sm btn-primary rounded-pill px-3 py-2"><i class="fas fa-search-plus me-2"></i>Inspect Architecture</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-1 mb-2">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">OpenAI GPT-4o</span>
+                <span class="project-tag">Gemini API</span>
+              </div>
+              <h4 class="project-title fw-bold mb-2">AI Automation Workflow</h4>
+              <p class="project-desc text-secondary small mb-4">Intelligent processing engine parsing customer inquiries. Uses OpenAI/Gemini models, semantic analysis, and LangChain memory structures for autonomous response dispatch.</p>
+              <div class="mt-auto pt-3 border-top border-secondary d-flex justify-content-between align-items-center">
+                <span class="text-primary small fw-bold">View Technical Specs <i class="fas fa-arrow-right ms-1"></i></span>
+                <small class="text-muted"><i class="far fa-eye me-1"></i>98 hits</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="dashboard" style="animation: fadeInUp 0.4s ease;">
+            <div class="project-card glass-card p-3 h-100 d-flex flex-column" onclick="launchProjectSpecs('api-integration-hub')">
+              <div class="project-img-wrapper mb-3 position-relative overflow-hidden rounded-3">
+                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=600" alt="API Integration Hub" class="project-img">
+                <div class="project-hover-overlay d-flex align-items-center justify-content-center">
+                  <span class="btn btn-sm btn-primary rounded-pill px-3 py-2"><i class="fas fa-search-plus me-2"></i>Inspect Architecture</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-1 mb-2">
+                <span class="project-tag">Flask</span>
+                <span class="project-tag">Celery</span>
+                <span class="project-tag">Redis</span>
+              </div>
+              <h4 class="project-title fw-bold mb-2">API Integration Hub</h4>
+              <p class="project-desc text-secondary small mb-4">Unified middleware webhook listener synchronizing payloads between Stripe, GitHub commits, and business messaging triggers via scalable backend endpoints.</p>
+              <div class="mt-auto pt-3 border-top border-secondary d-flex justify-content-between align-items-center">
+                <span class="text-primary small fw-bold">View Technical Specs <i class="fas fa-arrow-right ms-1"></i></span>
+                <small class="text-muted"><i class="far fa-eye me-1"></i>84 hits</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="dashboard" style="animation: fadeInUp 0.4s ease;">
+            <div class="project-card glass-card p-3 h-100 d-flex flex-column" onclick="launchProjectSpecs('analytics-dashboard')">
+              <div class="project-img-wrapper mb-3 position-relative overflow-hidden rounded-3">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600" alt="Smart Analytics Dashboard" class="project-img">
+                <div class="project-hover-overlay d-flex align-items-center justify-content-center">
+                  <span class="btn btn-sm btn-primary rounded-pill px-3 py-2"><i class="fas fa-search-plus me-2"></i>Inspect Architecture</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-1 mb-2">
+                <span class="project-tag">Django</span>
+                <span class="project-tag">SQLite</span>
+                <span class="project-tag">Chart.js</span>
+              </div>
+              <h4 class="project-title fw-bold mb-2">Smart Analytics Dashboard</h4>
+              <p class="project-desc text-secondary small mb-4">A high-fidelity administrative console visualization framework rendering real-time business health indices, server log parsing outputs, and user behaviors.</p>
+              <div class="mt-auto pt-3 border-top border-secondary d-flex justify-content-between align-items-center">
+                <span class="text-primary small fw-bold">View Technical Specs <i class="fas fa-arrow-right ms-1"></i></span>
+                <small class="text-muted"><i class="far fa-eye me-1"></i>176 hits</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="django" style="animation: fadeInUp 0.4s ease;">
+            <div class="project-card glass-card p-3 h-100 d-flex flex-column" onclick="launchProjectSpecs('gym-management')">
+              <div class="project-img-wrapper mb-3 position-relative overflow-hidden rounded-3">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600" alt="Gym Management System" class="project-img">
+                <div class="project-hover-overlay d-flex align-items-center justify-content-center">
+                  <span class="btn btn-sm btn-primary rounded-pill px-3 py-2"><i class="fas fa-search-plus me-2"></i>Inspect Architecture</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-1 mb-2">
+                <span class="project-tag">Django</span>
+                <span class="project-tag">MySQL</span>
+                <span class="project-tag">Bootstrap 5 UI</span>
+              </div>
+              <h4 class="project-title fw-bold mb-2">Gym Management System</h4>
+              <p class="project-desc text-secondary small mb-4">Database dashboard managing member profiles, enrollment plans, daily schedules, monthly payouts trackers, and trainer assignments schemas.</p>
+              <div class="mt-auto pt-3 border-top border-secondary d-flex justify-content-between align-items-center">
+                <span class="text-primary small fw-bold">View Technical Specs <i class="fas fa-arrow-right ms-1"></i></span>
+                <small class="text-muted"><i class="far fa-eye me-1"></i>53 hits</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="django" style="animation: fadeInUp 0.4s ease;">
+            <div class="project-card glass-card p-3 h-100 d-flex flex-column" onclick="launchProjectSpecs('restaurant-placing-engine')">
+              <div class="project-img-wrapper mb-3 position-relative overflow-hidden rounded-3">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=600" alt="Restaurant Placing Engine" class="project-img">
+                <div class="project-hover-overlay d-flex align-items-center justify-content-center">
+                  <span class="btn btn-sm btn-primary rounded-pill px-3 py-2"><i class="fas fa-search-plus me-2"></i>Inspect Architecture</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-1 mb-2">
+                <span class="project-tag">Django Channels</span>
+                <span class="project-tag">SQLite</span>
+                <span class="project-tag">WebSockets</span>
+              </div>
+              <h4 class="project-title fw-bold mb-2">Restaurant Placing Engine</h4>
+              <p class="project-desc text-secondary small mb-4">Real-time table-side order processing framework mapping chef dashboards, kitchen queue alerts, and billing receipts layouts.</p>
+              <div class="mt-auto pt-3 border-top border-secondary d-flex justify-content-between align-items-center">
+                <span class="text-primary small fw-bold">View Technical Specs <i class="fas fa-arrow-right ms-1"></i></span>
+                <small class="text-muted"><i class="far fa-eye me-1"></i>71 hits</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TIMELINE / EXPERIENCE -->
+    <section id="experience" class="py-section bg-secondary-dim">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">MY TIMELINE</span>
+          <h2 class="section-title">Academic & Professional Journey</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            A progression tracing internships, training cycles, free-agent coding, and deep academic assignments.
+          </p>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="100">
+            
+            <!-- GitHub Repos API Section -->
+            <h4 class="fw-bold mb-4"><i class="fab fa-github text-primary me-2"></i>Live GitHub Repositories</h4>
+            <div id="github-repos-grid" class="row g-3">
+              <!-- Instantiated by fetch API -->
+            </div>
+
+            <h4 class="fw-bold mt-5 mb-3"><i class="fab fa-github-alt text-primary me-2"></i>GitHub Contribution Matrix</h4>
+            <div class="github-graph-card glass-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small fw-semibold"><i class="fas fa-keyboard text-success me-1">My Commits Matrix</i></span>
+                <span class="small text-muted">1,214 total activities</span>
+              </div>
+              <div class="github-grid" id="github-contributions-grid">
+                <!-- Javascript fills grid boxes -->
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3 text-muted small">
+                <span>Less</span>
+                <div class="d-flex gap-1">
+                  <span class="github-cube lvl-0" style="width:12px; height:12px; border:1px solid rgba(0,0,0,0.1)"></span>
+                  <span class="github-cube lvl-1" style="width:12px; height:12px"></span>
+                  <span class="github-cube lvl-2" style="width:12px; height:12px"></span>
+                  <span class="github-cube lvl-3" style="width:12px; height:12px"></span>
+                  <span class="github-cube lvl-4" style="width:12px; height:12px"></span>
+                </div>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="timeline-container mt-5 mt-lg-0">
+              
+              <!-- Current Internship -->
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card glass-card">
+                  <span class="timeline-date">JANUARY 2026 - PRESENT</span>
+                  <h3 class="timeline-role">Python Developer Intern</h3>
+                  <h4 class="timeline-company">BRAINYBEAM INFO-TECH PVT. LTD.</h4>
+                  <p class="text-secondary mb-0 small">
+                    Undergoing structured training in Python and Django development. Working on real-world projects, implementing OOP concepts and database integration using MySQL, and improving problem-solving skills through practical coding tasks.
+                  </p>
+                </div>
+              </div>
+
+              <!-- B.Tech Study -->
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card glass-card">
+                  <span class="timeline-date">2022 - 2026</span>
+                  <h3 class="timeline-role">B.Tech Computer Engineering Student</h3>
+                  <h4 class="timeline-company">G H Patel College of Engineering & Technology</h4>
+                  <p class="text-secondary mb-0 small">
+                    Pursuing Bachelor of Technology in Computer Engineering with a CGPA of 6.71. Built projects in Python, Django, MySQL and Bootstrap with strong focus on data structures, OOP and REST API design.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Coursera Learning -->
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card glass-card">
+                  <span class="timeline-date">2023 - 2024</span>
+                  <h3 class="timeline-role">Self-Paced Certification</h3>
+                  <h4 class="timeline-company">Coursera Online Platform</h4>
+                  <p class="text-secondary mb-0 small">
+                    Completed 5 Coursera certifications covering Core Java, Object Oriented Programming in Java, and Linux Commands & Shell Scripting to strengthen foundational skills.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CERTIFICATIONS -->
+    <section id="certifications" class="py-section">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">CREDENTIALS</span>
+          <h2 class="section-title">Certifications & Accreditations</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            Validating technical proficiencies from IBM, Duke University, and Brainybeam platforms.
+          </p>
+        </div>
+
+        <div class="row g-4" id="certificates-target-grid">
+          <!-- Populated dynamically via API -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: RESUME HUB -->
+    <section id="resume" class="py-section bg-secondary-dim">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">DOCUMENTS</span>
+          <h2 class="section-title">Interactive Resume Terminal</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            View complete profile credentials online, printed directly into a simulated professional document viewer below.
+          </p>
+        </div>
+
+        <div class="resume-terminal" data-aos="zoom-in">
+          <div class="terminal-window mb-4">
+            <div class="terminal-header">
+              <div class="terminal-circles">
+                <span class="terminal-circle terminal-red"></span>
+                <span class="terminal-circle terminal-yellow"></span>
+                <span class="terminal-circle terminal-green"></span>
+              </div>
+              <div class="terminal-title">view - resume_compiled.pdf</div>
+            </div>
+            
+            <div class="resume-frame-mimic">
+              <div class="d-flex justify-content-between align-items-start border-bottom pb-3 mb-4">
+                <div>
+                  <h3 class="fw-bold text-gradient-primary mb-1">Ghanshyam Patel</h3>
+                  <p class="mb-0 text-secondary fw-semibold">Gujarat, India | Python Developer & Web Application Engineer</p>
+                </div>
+                <div class="text-end text-muted small">
+                  <p class="mb-1"><i class="fas fa-envelope me-1"></i>gp262099@gmail.com</p>
+                  <p class="mb-1"><i class="fas fa-phone me-1"></i>+91 6352324371</p>
+                  <p class="mb-0"><i class="fab fa-linkedin me-1"></i>linkedin.com/in/ghanshyamptl</p>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <h5 class="fw-bold text-primary border-bottom pb-1"><i class="fas fa-user-tie me-2"></i>Profile Summary</h5>
+                <p class="small text-secondary">
+                  Motivated Computer Engineering student with strong foundation in Python, Django, Web Development, and Data Structures. Worked as a Python Developer Intern at BRAINYBEAM INFO-TECH PVT. LTD., gaining hands-on experience in real-world application development. Passionate about writing clean code, solving real problems and developing scalable web applications.
+                </p>
+              </div>
+
+              <div class="mb-4">
+                <h5 class="fw-bold text-primary border-bottom pb-1"><i class="fas fa-bullseye me-2"></i>Education</h5>
+                <div class="d-flex justify-content-between mb-1">
+                  <strong class="text-gradient-primary">B.Tech - Computer Engineering</strong>
+                  <span class="text-muted small">June 2022 &mdash; 2026</span>
+                </div>
+                <p class="small text-secondary mb-1">G H Patel College of Engineering and Technology</p>
+                <p class="small text-secondary mb-0"><span class="badge bg-primary">CGPA: 6.71</span></p>
+              </div>
+
+              <div>
+                <h5 class="fw-bold text-primary border-bottom pb-1"><i class="fas fa-star me-2"></i>Key Projects</h5>
+                <ul class="small text-secondary ps-3">
+                  <li class="mb-2"><strong>Dreamland Travels (Web Application):</strong> Built a travel booking web app using Python and Django with MySQL database integration, responsive UI using HTML, CSS, JavaScript and Bootstrap.</li>
+                  <li class="mb-0"><strong>Gym Management System (Django):</strong> Full-stack system with secure admin, member registration, package management, invoice generation, and dashboard analytics using SQLite and Bootstrap.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center d-flex justify-content-center gap-3">
+            <a href="assets/documents/resume.pdf" download onclick="trackDynamicEvent('resume_download', 'portfolio')" class="btn btn-primary rounded-pill px-4 py-3 shadow">
+              <i class="fas fa-download me-2"></i>Download Portfolio PDF
+            </a>
+            <a href="assets/documents/resume.pdf" download onclick="trackDynamicEvent('resume_download', 'ats')" class="btn btn-outline-secondary rounded-pill px-4 py-3">
+              <i class="fas fa-file-invoice me-2"></i>Download ATS-Friendly CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: peer recommendations -->
+    <section id="testimonials" class="py-section">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">KUDOS</span>
+          <h2 class="section-title">Peer Recommendations</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            Honest critiques and recommendations from mentors and development peers.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-card glass-card h-100">
+              <div class="testimonial-quote">
+                "Ghanshyam demonstrates a strong understanding of core Python structures and Django MVC configurations. He single-handedly resolved billing validation scripts during our project cycles."
+              </div>
+              <div class="testimonial-profile">
+                <div class="testimonial-avatar">A</div>
+                <div>
+                  <h5 class="testimonial-name">Anand Sharma</h5>
+                  <span class="testimonial-title-tag">Project Mentor / Senior Dev</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-card glass-card h-100">
+              <div class="testimonial-quote">
+                "His focus on automated pipelines helps save significant timing. When connecting AI models with local vector indexes, he ensures exception cases are parsed cleanly."
+              </div>
+              <div class="testimonial-profile">
+                <div class="testimonial-avatar">P</div>
+                <div>
+                  <h5 class="testimonial-name">Pooja Patel</h5>
+                  <span class="testimonial-title-tag">Academic Coordinator</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial-card glass-card h-100">
+              <div class="testimonial-quote">
+                "Ghanshyam structure files clean and optimizes code loops rigorously. His SaaS-inspired design approach makes backend interfaces clean and professional."
+              </div>
+              <div class="testimonial-profile">
+                <div class="testimonial-avatar">K</div>
+                <div>
+                  <h5 class="testimonial-name">Kamil Ahmed</h5>
+                  <span class="testimonial-title-tag">Bootcamp Team Lead</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: CONTACT SECTION -->
+    <section id="contact" class="py-section bg-secondary-dim">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="section-label">GET IN TOUCH</span>
+          <h2 class="section-title">Start a Project Session</h2>
+          <p class="text-secondary max-width-600 mx-auto">
+            Ready to integrate AI automation workflows or configure custom Python databases? Let's connect and discuss collaboration opportunities.
+          </p>
+        </div>
+
+        <div class="row g-5">
+          <!-- Contact Channels -->
+          <div class="col-lg-5" data-aos="fade-right">
+            <h4 class="fw-bold mb-4">Contact Channels</h4>
+            <div class="contact-info-list mb-4">
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-info-content">
+                  <h5>Developer Email</h5>
+                  <p>gp262099@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="contact-info-content">
+                  <h5>Direct Contact Line</h5>
+                  <p>+91 6352324371</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="contact-info-content">
+                  <h5>Service Location</h5>
+                  <p>Gujarat, India (Open for Remote / Relocation)</p>
+                </div>
+              </div>
+            </div>
+
+            <h4 class="fw-bold mb-3">Sync Socially</h4>
+            <div class="d-flex gap-3 mb-4">
+              <a href="https://github.com/dhyan2309" target="_blank" class="btn btn-outline-secondary rounded-pill px-3 py-2" aria-label="Social Link GitHub"><i class="fab fa-github me-2"></i>GitHub</a>
+              <a href="https://www.linkedin.com/in/ghanshyamptl" target="_blank" class="btn btn-outline-secondary rounded-pill px-3 py-2" aria-label="Social Link LinkedIn"><i class="fab fa-linkedin me-2"></i>LinkedIn</a>
+            </div>
+
+            <!-- Google Maps Embed Card -->
+            <div class="contact-map-wrapper" data-aos="fade-up" data-aos-delay="200">
+              <div class="glass-card p-1 rounded-4 overflow-hidden border border-secondary" style="height: 180px;">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14736.290807661215!2d72.92138981162635!3d22.537152034870425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e4e74c0000001%3A0x3344697fedb1a511!2sG%20H%20Patel%20College%20of%20Engineering%20%26%20Technology!5e0!3m2!1sen!2sin!4v1700000000000" 
+                  width="100%" 
+                  height="100%" 
+                  class="contact-map-iframe"
+                  style="border:0; border-radius: 12px;" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Panel -->
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="glass-card p-4 p-md-5 rounded-4 glow-wrapper">
+              <div class="mb-4">
+                <h4 class="fw-bold mb-1">Send a Message</h4>
+                <p class="text-secondary small mb-0">Fill out the form and I'll get back to you shortly.</p>
+              </div>
+
+              <form id="portfolioContactForm" class="contact-form">
+                {% csrf_token %}
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label small text-secondary">Your Name</label>
+                    <input type="text" id="contactName" class="form-control" placeholder="Ghanshyam Patel" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label small text-secondary">Your Email Address</label>
+                    <input type="email" id="contactEmail" class="form-control" placeholder="email@gmail.com" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label small text-secondary">Subject / Inquiry Context</label>
+                    <input type="text" id="contactSubject" class="form-control" placeholder="AI integration / Web Project inquiry" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label small text-secondary">Message Content</label>
+                    <textarea id="contactMessage" class="form-control" rows="5" placeholder="Hi Ghanshyam, I'd like to collaborate on..." required></textarea>
+                  </div>
+
+                  <!-- reCAPTCHA Simulated Widget wrapper -->
+                  <div class="col-12">
+                     <div class="recaptcha-simulate-box p-3 border rounded-3 glass-card d-flex align-items-center justify-content-between">
+                       <div class="d-flex align-items-center gap-3">
+                         <input type="checkbox" id="captchaSimulate" class="form-check-input" required style="width: 24px; height: 24px; cursor: pointer;">
+                         <label for="captchaSimulate" class="form-check-label small fw-semibold text-secondary" style="cursor: pointer;">I am not a robot</label>
+                       </div>
+                       <div class="text-center text-muted small">
+                         <i class="fab fa-google text-primary fs-4 mb-1"></i>
+                         <div>reCAPTCHA Secure</div>
+                       </div>
+                     </div>
+                  </div>
+
+                  <div class="col-12 text-end">
+                    <button type="submit" class="btn btn-primary rounded-pill px-4 py-3 w-100 w-sm-auto" id="contact-btn-submit">
+                      <i class="fas fa-paper-plane me-2"></i>Dispatch Secure Form
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Notifications response zone -->
+              <div id="form-alert-container"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER & BONUS ACCENTS -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <h4 class="fw-bold navbar-brand-name mb-2">Ghanshyam.dev</h4>
+            <p class="text-secondary small mb-0">Designed & engineered for optimization & precision.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-3">
+              <a href="https://github.com/dhyan2309" target="_blank" class="text-secondary fs-5 hover-primary" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/ghanshyamptl" target="_blank" class="text-secondary fs-5 hover-primary" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="mailto:gp262099@gmail.com" class="text-secondary fs-5 hover-primary" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="d-flex justify-content-center justify-content-md-end gap-3 small text-secondary">
+              <span>&copy; 2026 Ghanshyam Patel. All rights reserved.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+  </div>
+
+  <!-- FLOATING AI ASSISTANT CHATBOT -->
+  <div id="chatbot-wrapper">
+    <button id="chatbot-toggle" class="chatbot-btn" aria-label="Open AI Assistant">
+      <i class="fas fa-robot"></i>
+      <span class="badge bg-danger position-absolute top-0 start-100 translate-middle-x rounded-pill">1</span>
+    </button>
+    
+    <div id="chatbot-container" class="glass-panel text-start">
+      <div class="chatbot-header d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-2">
+          <div class="chat-status-dot"></div>
+          <div>
+            <h6 class="fw-bold mb-0 text-white">Ghanshyam's AI Assistant</h6>
+            <small class="text-muted" style="font-size: 0.7rem;">Powered by Gemini 1.5</small>
+          </div>
+        </div>
+        <button id="chatbot-close" class="btn btn-link text-white p-0"><i class="fas fa-times"></i></button>
+      </div>
+      
+      <div class="chatbot-body" id="chatbot-messages-box">
+        <div class="chat-msg system-msg">
+          Hello recruiter! I am Ghanshyam's AI assistant. Ask me questions about his skills, experience, projects, or how to contact him.
+        </div>
+      </div>
+
+      <!-- Quick prompts triggers buttons -->
+      <div class="chatbot-prompts px-3 py-1">
+        <button onclick="sendQuickPrompt('Tell me about Ghanshyam')" class="prompt-chip">About him</button>
+        <button onclick="sendQuickPrompt('What are his project details?')" class="prompt-chip">Projects</button>
+        <button onclick="sendQuickPrompt('List his technology skills')" class="prompt-chip">Skills</button>
+        <button onclick="sendQuickPrompt('How can I contact Ghanshyam?')" class="prompt-chip">Contact Info</button>
+      </div>
+
+      <div class="chatbot-footer border-top p-2">
+        <form id="chatbotForm" class="d-flex gap-2">
+          <input type="text" id="chatbotInput" class="form-control form-control-sm rounded-pill" placeholder="Ask something..." autocomplete="off">
+          <button type="submit" class="btn btn-primary btn-sm rounded-pill px-3"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Technical Specs Modal -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="projectDetailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-glass">
+        <div class="modal-header border-bottom-0 pb-0">
+          <h4 class="modal-title fw-bold" id="projectDetailModalLabel">Project Specifications</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body py-4" id="projectDetailModalBody">
+          <!-- Injected dynamically by Django API fetch -->
+          <div class="text-center py-5">
+            <span class="spinner-border text-primary" role="status"></span>
+            <p class="mt-2 text-muted">Retrieving technical specifications from Django DB models...</p>
+          </div>
+        </div>
+        <div class="modal-footer border-top-0 pt-0">
+          <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-4" data-bs-dismiss="modal">Close Specs</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core JavaScript Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

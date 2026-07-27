@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Engineering Blog | Patel Ghanshyam</title>
+  <meta name="title" content="Engineering Blog | Patel Ghanshyam">
+  <meta name="description" content="Technical blog of Patel Ghanshyam Jayeshkumar detailing backend architecture, LLMs workflows, RAG integrations, and Django optimization tricks.">
+  <meta name="keywords" content="Python Blog, Django Code, AI Development Secrets, Web Developer Blog">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Engineering Blog | Patel Ghanshyam">
+  <meta property="og:description" content="Technical notes on database queries optimizations, vector systems, and Python app caching.">
+
+  <!-- Core Libraries stylesheet -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="/css/styles.css">
+  
+  <style>
+    /* Additional custom blog enhancements */
+    .blog-hero {
+      background: radial-gradient(circle at 10% 20%, var(--primary-glow) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, var(--primary-glow) 0%, transparent 40%);
+      padding: 10rem 0 4rem 0;
+    }
+    .blog-search-card {
+      border-radius: 20px;
+      padding: 1.5rem;
+    }
+    .blog-list-card {
+      transition: var(--transition-smooth);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .blog-list-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-lg), var(--shadow-glow);
+    }
+    .blog-list-img {
+      height: 180px;
+      object-fit: cover;
+      width: 100%;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .blog-list-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .blog-badge-tag {
+      font-size: 0.75rem;
+      background-color: var(--primary-glow);
+      color: var(--primary);
+      padding: 0.25rem 0.6rem;
+      border-radius: 30px;
+      font-weight: 600;
+      border: 1px solid rgba(37,99,235,0.15);
+    }
+    .category-link {
+      display: block;
+      color: var(--text-secondary);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      transition: var(--transition-smooth);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .category-link:hover, .category-link.active {
+      background-color: var(--primary-glow);
+      color: var(--primary);
+    }
+    .tag-bubble {
+      display: inline-block;
+      font-size: 0.75rem;
+      background-color: var(--bg-tertiary);
+      color: var(--text-secondary);
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      margin-right: 0.4rem;
+      margin-bottom: 0.4rem;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+      border: 1px solid var(--border-color);
+    }
+    .tag-bubble:hover {
+      background-color: var(--primary-glow);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Tracker -->
+  <div class="scroll-progress"></div>
+
+  <!-- Background Particle Animation -->
+  <div id="particles-js"></div>
+
+  <!-- Main Grid Wrapper -->
+  <div class="content-wrapper">
+
+    <!-- Floating Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom glass-panel">
+      <div class="container-fluid">
+        <a class="navbar-brand fs-4 navbar-brand-name" href="/">Ghanshyam.dev</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="portfolioNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/">Home</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom active" href="/blog/">Blog</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/#about">About</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="/#contact">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+              <i class="fas fa-sun"></i>
+            </button>
+            <a href="/#contact" class="btn btn-primary btn-sm rounded-pill px-4">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECTION: BLOG HERO -->
+    <section class="blog-hero">
+      <div class="container">
+        <div class="text-center" data-aos="fade-up">
+          <span class="section-label">TECHNICAL LOGS</span>
+          <h1 class="display-4 fw-extrabold mt-3 mb-3 text-gradient-primary">Engineering & Architecture Blog</h1>
+          <p class="lead text-secondary max-width-600 mx-auto">
+            Deep dives into python optimization, database design indices, LLMs, and vector stores integrations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: BLOG LIST AND CONTROLS -->
+    <section class="py-section pt-0">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Sidebar filters -->
+          <div class="col-lg-3" data-aos="fade-right">
+            <!-- Search Widget -->
+            <div class="blog-search-card glass-card mb-4">
+              <h5 class="fw-bold mb-3"><i class="fas fa-search text-primary me-2"></i>Search Posts</h5>
+              <form action="/blog/" method="GET">
+                <div class="position-relative">
+                  <input type="text" name="q" value="{{ query }}" class="form-control rounded-pill pe-5" placeholder="Search keywords..." style="background: var(--bg-secondary); border-color: var(--border-color); color: var(--text-primary);">
+                  <button type="submit" class="btn btn-link position-absolute end-0 top-50 translate-middle-y text-primary"><i class="fas fa-arrow-right"></i></button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Categories Widget -->
+            <div class="blog-search-card glass-card mb-4">
+              <h5 class="fw-bold mb-3"><i class="fas fa-filter text-primary me-2"></i>Categories</h5>
+              <div class="d-flex flex-column gap-1">
+                <a href="/blog/" class="category-link {% if not selected_category %}active{% endif %}">
+                  <i class="fas fa-layer-group me-2"></i>All categories
+                </a>
+                {% for cat in categories %}
+                <a href="/blog/?category={{ cat }}" class="category-link {% if selected_category == cat %}active{% endif %}">
+                  <i class="fas fa-code me-2"></i>{{ cat }}
+                </a>
+                {% endfor %}
+              </div>
+            </div>
+
+            <!-- Tags Widget -->
+            <div class="blog-search-card glass-card">
+              <h5 class="fw-bold mb-3"><i class="fas fa-tags text-primary me-2"></i>Popular Tags</h5>
+              <div class="lh-lg">
+                {% for tag in tags %}
+                <a href="/blog/?q={{ tag }}" class="tag-bubble">{{ tag }}</a>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog catalog grid -->
+          <div class="col-lg-9" data-aos="fade-left">
+            <div class="row g-4">
+              {% if posts %}
+                {% for post in posts %}
+                <div class="col-md-6">
+                  <article class="blog-list-card glass-card">
+                    <img src="{{ post.image_url }}" alt="{{ post.title }}" class="blog-list-img">
+                    <div class="blog-list-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="blog-badge-tag">{{ post.category }}</span>
+                        <small class="text-muted"><i class="far fa-eye me-1"></i>{{ post.views_count }} views</small>
+                      </div>
+                      <h4 class="fw-bold mb-3"><a href="/blog/{{ post.slug }}/" class="text-decoration-none text-primary" style="color: var(--text-primary) !important;">{{ post.title }}</a></h4>
+                      <p class="text-secondary small mb-4">{{ post.summary }}</p>
+                      
+                      <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top border-secondary">
+                        <small class="text-muted"><i class="far fa-calendar me-1"></i>{{ post.created_at|date:"M d, Y" }}</small>
+                        <a href="/blog/{{ post.slug }}/" class="btn btn-outline-primary btn-sm rounded-pill px-3">Read Article <i class="fas fa-arrow-right ms-1"></i></a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                {% endfor %}
+              {% else %}
+                <div class="col-12 text-center py-5">
+                  <div class="glass-card p-5 rounded-4">
+                    <i class="fas fa-book-open fs-1 text-primary mb-3"></i>
+                    <h4 class="fw-bold">No Blog Posts Matches Found</h4>
+                    <p class="text-secondary">Try searching for other keywords, or browse category catalogs.</p>
+                    <a href="/blog/" class="btn btn-primary rounded-pill px-4 mt-3">Reset Filters</a>
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <h4 class="fw-bold navbar-brand-name mb-2">Ghanshyam.dev</h4>
+            <p class="text-secondary small mb-0">Designed & engineered for optimization & precision.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-3">
+              <a href="https://github.com/dhyan2309" target="_blank" class="text-secondary fs-5 hover-primary" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/ghanshyamptl" target="_blank" class="text-secondary fs-5 hover-primary" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <div class="d-flex justify-content-center justify-content-md-end gap-3 small text-secondary">
+              <span>&copy; 2026 Ghanshyam Patel. All rights reserved.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Core JavaScript Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize AOS
+      if (typeof AOS !== 'undefined') {
+        AOS.init({ duration: 800, once: true });
+      }
+
+      // Initialize Theme Toggle
+      const toggleBtn = document.getElementById('theme-toggle');
+      const toggleIcon = toggleBtn?.querySelector('i');
+      const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      updateThemeIcon(savedTheme, toggleIcon);
+
+      toggleBtn?.addEventListener('click', () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', newTheme);
+        localStorage.setItem('portfolio-theme', newTheme);
+        updateThemeIcon(newTheme, toggleIcon);
+        initParticlesBg(newTheme);
+      });
+
+      function updateThemeIcon(theme, iconEl) {
+        if (!iconEl) return;
+        iconEl.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+      }
+
+      // Particles load
+      function initParticlesBg(theme) {
+        if (typeof particlesJS !== 'undefined') {
+          const isDark = theme === 'dark';
+          const pColor = isDark ? '#ffffff' : '#2563eb';
+          const lColor = isDark ? '#3b82f6' : '#2563eb';
+          particlesJS('particles-js', {
+            "particles": {
+              "number": { "value": 75, "density": { "enable": true, "value_area": 800 } },
+              "color": { "value": pColor },
+              "shape": { "type": "circle" },
+              "opacity": { "value": isDark ? 0.12 : 0.06, "random": false },
+              "size": { "value": 3, "random": true },
+              "line_linked": { "enable": true, "distance": 150, "color": lColor, "opacity": isDark ? 0.08 : 0.03, "width": 1 },
+              "move": { "enable": true, "speed": 1.2, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+            },
+            "interactivity": { "detect_on": "canvas", "events": { "onhover": { "enable": true, "mode": "grab" }, "resize": true }, "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.2 } } } },
+            "retina_detect": true
+          });
+        }
+      }
+      initParticlesBg(savedTheme);
+    });
+  </script>
+</body>
+</html>
