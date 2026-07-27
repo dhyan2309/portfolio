@@ -18,3 +18,5 @@ from django.core.wsgi import get_wsgi_application
 os.environ['VERCEL'] = '1'
 
 application = get_wsgi_application()
+app = application
+
